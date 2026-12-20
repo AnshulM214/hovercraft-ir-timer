@@ -1,0 +1,24 @@
+# Local fabrication exports, editable hardware and ordering records
+*.step
+*.STEP
+*.stp
+*.kicad_*
+*.gbr
+*.drl
+*.gbl
+*.gtl
+*.gts
+*.gbs
+*.gto
+*.gbo
+*.gm1
+*.zip
+/Order/
+/RevB/
+/RevC/
+/outputs/
+/work/
+*Costs*.xlsx
+*Inventory*.xlsx
+*.bom.csv
+.DS_Store
